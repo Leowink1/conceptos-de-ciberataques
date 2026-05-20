@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bienvenida Personalizada</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color:white;
+}
+
+.contenedor{
+    background: rgba(255,255,255,0.1);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    backdrop-filter: blur(10px);
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+    width:350px;
+}
+
+h1{
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+input{
+    width:90%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    font-size:1rem;
+    margin-bottom:20px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    background:white;
+    color:#2a5298;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#hora{
+    margin-top:15px;
+    font-size:1rem;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <!-- FORMULARIO -->
+    <div id="formulario">
+
+        <h1>Ingresa tu nombre</h1>
+
+        <input 
+            type="text" 
+            id="nombreInput" 
+            placeholder="Escribe tu nombre"
+        >
+
+        <br>
+
+        <button onclick="guardarNombre()">
+            Continuar
+        </button>
+
+    </div>
+
+    <!-- BIENVENIDA -->
+    <div id="bienvenida" style="display:none;">
+
+        <h1 id="mensaje"></h1>
+
+        <p id="hora"></p>
+
+        <button onclick="saludar()">
+            Mostrar saludo
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+// BORRAR DATOS AL RECARGAR
+sessionStorage.clear();
+
+let nombreUsuario = sessionStorage.getItem("nombre");
+
+// Detectar ENTER
+document.getElementById("nombreInput")
+.addEventListener("keypress", function(event){
+
+    if(event.key === "Enter"){
+
+        guardarNombre();
+
+    }
+
+});
+
+// Guardar nombre
+function guardarNombre(){
+
+    let nombre = document.getElementById("nombreInput").value;
+
+    if(nombre.trim() === ""){
+
+        alert("Por favor ingresa un nombre");
+
+        return;
+    }
+
+    sessionStorage.setItem("nombre", nombre);
+
+    mostrarBienvenida(nombre);
+}
+
+// Mostrar bienvenida
+function mostrarBienvenida(nombre){
+
+    nombreUsuario = nombre;
+
+    document.getElementById("formulario").style.display = "none";
+
+    document.getElementById("bienvenida").style.display = "block";
+
+    document.getElementById("mensaje")
+    .textContent = `¡Bienvenido, ${nombreUsuario}!`;
+
+    actualizarHora();
+
+    setInterval(actualizarHora, 1000);
+}
+
+// Hora en vivo
+function actualizarHora(){
+
+    let fecha = new Date();
+
+    let hora = fecha.toLocaleTimeString();
+
+    document.getElementById("hora")
+    .textContent = `Hora actual: ${hora}`;
+}
+
+// Saludo
+function saludar(){
+
+    alert(`Que tengas un gran día, ${nombreUsuario} 😄`);
+
+}
+
+</script>
+
+</body>
+</html>

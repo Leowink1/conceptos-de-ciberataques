@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tríada CIA - Estilo Neón</title>
+
+    <!-- Fuente futurista -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: 'Orbitron', sans-serif;
+            background: #050816;
+            color: #e0f7ff;
+            line-height: 1.8;
+        }
+
+        /* ================= HEADER ================= */
+
+        header{
+            background: linear-gradient(135deg, #0f172a, #020617);
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom: 3px solid #ff00ff55;
+
+            box-shadow:
+                0 0 10px #00ffff,
+                0 0 20px #00ffff,
+                0 0 40px #00ffff;
+        }
+
+        header h1{
+            font-size: 3rem;
+            color: #ff00ff55;
+
+            text-shadow:
+                0 0 5px #ff00ff55,
+                0 0 10px #ff00ff55,
+                0 0 20px #ff00ff55,
+                0 0 40px #ff00ff55;
+        }
+
+        header p{
+            margin-top: 1rem;
+            color: #ffbdb8;
+            font-size: 1rem;
+            letter-spacing: 2px;
+        }
+
+        /* ================= CONTENEDOR ================= */
+
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            padding: 2rem;
+        }
+
+        /* ================= SECCIONES ================= */
+
+        section{
+            background: rgba(15, 23, 42, 0.85);
+
+            margin-bottom: 2rem;
+            padding: 2rem;
+
+            border-radius: 15px;
+
+            border: 1px solid #ff00ff55;
+
+            box-shadow:
+                0 0 10px #00ffff33,
+                0 0 20px #00ffff22;
+
+            animation: glow 3s infinite alternate;
+        }
+
+        h2{
+            color: #ff00ff55;
+            margin-bottom: 1rem;
+
+            border-bottom: 2px solid #ff00ff55;
+            padding-bottom: .5rem;
+
+            text-shadow:
+                0 0 5px #ff00ff55,
+                0 0 15px #ff00ff55;
+        }
+
+        h3{
+            color: #ff00ff;
+
+            text-shadow:
+                0 0 5px #ff00ff,
+                0 0 15px #ff00ff;
+
+            margin-bottom: .7rem;
+        }
+
+        p{
+            margin-bottom: 1rem;
+        }
+
+        ul{
+            padding-left: 2rem;
+        }
+
+        li{
+            margin-bottom: .7rem;
+        }
+
+        strong{
+            color: #ff00ff55;
+        }
+
+        /* ================= ATAQUES ================= */
+
+        .ataque{
+            background: rgba(255, 0, 255, 0.07);
+
+            border-left: 5px solid #ff00ff55;
+
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 0 10px #ff00ff55,
+                0 0 20px #ff00ff22;
+        }
+
+        .impacto{
+            color: #ff4d6d;
+            font-weight: bold;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer{
+            text-align: center;
+
+            padding: 2rem;
+
+            background: #020617;
+
+            border-top: 2px solid #ff0000;
+
+            color: #ff0000;
+
+            box-shadow:
+                0 0 10px #ff0000,
+                0 0 20px #ff0000;
+        }
+
+        /* ================= EFECTOS ================= */
+
+        @keyframes glow{
+
+            0%{
+                box-shadow:
+                    0 0 10px #00ffff22,
+                    0 0 20px #00ffff11;
+            }
+
+            100%{
+                box-shadow:
+                    0 0 20px #00ffff66,
+                    0 0 40px #00ffff33;
+            }
+
+        }
+
+        /* ================= HOVER ================= */
+
+        section:hover{
+
+            transform: scale(1.01);
+
+            transition: 0.3s;
+
+            box-shadow:
+                0 0 20px #00ffff,
+                0 0 40px #00ffff44;
+        }
+
+        .ataque:hover{
+
+            transform: translateY(-5px);
+
+            transition: 0.3s;
+
+            box-shadow:
+                0 0 20px #ff00ff,
+                0 0 40px #ff00ff55;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>TRÍADA CIA (Confidencialidad,integridad y Disponibilidad) </h1>
+        <p>• Educación en Ciberseguridad • </p>
+    </header>
+
+    <div class="container">
+
+        <section>
+
+            <h2>¿Qué es un Ataque Informático?</h2>
+
+            <p>
+                Un <strong>ataque informático</strong> es una acción maliciosa
+                destinada a explotar vulnerabilidades en sistemas,
+                redes o aplicaciones para robar información,
+                causar daños o interrumpir servicios.
+            </p>
+
+        </section>
+
+        <section>
+
+            <h2>Vulnerabilidad, Amenaza y Ataque</h2>
+
+            <ul>
+
+                <li>
+                    <strong>Vulnerabilidad:</strong>
+                    Debilidad en un sistema.
+                </li>
+
+                <li>
+                    <strong>Amenaza:</strong>
+                    Elemento que puede explotar esa debilidad.
+                </li>
+
+                <li>
+                    <strong>Ataque:</strong>
+                    Acción concreta realizada por el atacante.
+                </li>
+
+            </ul>
+
+        </section>
+
+        <section>
+
+            <h2>Motivaciones de los Atacantes</h2>
+
+            <p>
+                Los ciberdelincuentes pueden actuar por:
+                <strong>dinero</strong>,
+                <strong>espionaje</strong>,
+                <strong>sabotaje</strong>
+                o <strong>activismo digital</strong>.
+            </p>
+
+        </section>
+
+        <section>
+
+            <h2>Tipos de Ataques</h2>
+
+            <!-- PHISHING -->
+
+            <div class="ataque">
+
+                <h3>PHISHING</h3>
+
+                <p>
+                    Engaña al usuario mediante correos o sitios falsos
+                    para robar credenciales.
+                </p>
+
+                <p>
+                    <strong>Pilar afectado:</strong>
+                    <span class="impacto">Confidencialidad</span>
+                </p>
+
+            </div>
+
+            <!-- DDOS -->
+
+            <div class="ataque">
+
+                <h3>ATAQUE DDoS</h3>
+
+                <p>
+                    Satura servidores con tráfico masivo
+                    hasta dejarlos fuera de servicio.
+                </p>
+
+                <p>
+                    <strong>Pilar afectado:</strong>
+                    <span class="impacto">Disponibilidad</span>
+                </p>
+
+            </div>
+
+            <!-- SQL -->
+
+            <div class="ataque">
+
+                <h3>INYECCIÓN SQL</h3>
+
+                <p>
+                    Inserta comandos SQL maliciosos
+                    para manipular bases de datos.
+                </p>
+
+                <p>
+                    <strong>Pilar afectado:</strong>
+                    <span class="impacto">Integridad</span>
+                </p>
+
+            </div>
+
+            <!-- FUERZA BRUTA -->
+
+            <div class="ataque">
+
+                <h3>FUERZA BRUTA</h3>
+
+                <p>
+                    Prueba miles de contraseñas automáticamente
+                    hasta encontrar la correcta.
+                </p>
+
+                <p>
+                    <strong>Pilar afectado:</strong>
+                    <span class="impacto">Confidencialidad</span>
+                </p>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>Conclusión</h2>
+
+            <p>
+                La <strong>Tríada CIA</strong>
+                representa los pilares fundamentales
+                de la seguridad informática:
+                <strong>Confidencialidad</strong>,
+                <strong>Integridad</strong>
+                y <strong>Disponibilidad</strong>.
+            </p>
+
+        </section>
+
+    </div>
+
+    <footer>
+
+        <p>
+            © 2026 Educación en Ciberseguridad
+        </p>
+
+    </footer>
+
+</body>
+</html>
